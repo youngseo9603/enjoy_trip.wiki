@@ -6,14 +6,15 @@ API 명세서
 * [/home - 홈 화면](https://github.com/youngseo9603/food_trip/wiki/%ED%99%88)
 
 **유저**
-* [/login - 로그인]()
-* [ - 회원가입]()
-* [ - 마이페이지]()
-* [ - ]()
+* [/user/login - 로그인]()
+* [/user/signin - 회원가입]()
+* [/user/mypage - 마이페이지 조회]()
+* [/user/mypage - 마이페이지 정보 수정]()
+* [/user/password - 비밀번호 재설정]
 
 **여행**
-* [/trip_list - 여행 목록]()
-* [/trip]()
+* [/trip/list - 여행 목록]()
+* [/trip/{tripIndex}]()
 
 **커뮤니티**
 * [/board_list - 게시판 목록]()
