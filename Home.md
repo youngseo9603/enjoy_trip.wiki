@@ -6,7 +6,7 @@ API 명세서
 * [/home - 홈 화면](https://github.com/youngseo9603/food_trip/wiki/%ED%99%88)
 
 **유저**
-* [/user/login - 로그인]()
+* [/user/login - 로그인](https://github.com/youngseo9603/food_trip/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [/user/signin - 회원가입]()
 * [/user/mypage - 마이페이지 조회]()
 * [/user/mypage - 마이페이지 정보 수정]()
