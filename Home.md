@@ -13,12 +13,20 @@ API 명세서
 * [/user/password - 비밀번호 재설정]()
 
 **여행**
+* [/trip/search - 여행지 검색]()
 * [/trip/list - 여행 목록]()
 * [/trip/{tripIndex} - 여행 정보 조회]()
 * [/trip/{tripIndex} - 여행 정보 수정]()
 
+
+
 **커뮤니티**
-* [/board_list - 게시판 목록]()
+* [/board/list - 게시판 목록]()
+* [/board/{boardIndex} - 게시판 조회]()
+* [/board/{boardIndex} - 게시판 생성]()
+* [/board/{boardIndex} - 게시판 수정]()
+* [/board/{boardIndex} - 게시판 삭제]()
+* [/board/search - 게시판 검색]()
 
 ***
 ### 예시
