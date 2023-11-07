@@ -11,6 +11,9 @@ API 명세서
 * [/user/mypage - 마이페이지 조회](https://github.com/youngseo9603/food_trip/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)
 * [/user/mypage/update - 마이페이지 정보 수정](https://github.com/youngseo9603/food_trip/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
 * [/user/password - 마이페이지 정보 수정]()
+
+
+
 **여행**
 * [/trip/search - 여행지 검색]()
 * [/trip/list - 여행 목록]()
