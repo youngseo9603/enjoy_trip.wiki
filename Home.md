@@ -3,6 +3,7 @@ API 명세서
 ***
 ### 
 **홈**
+* [/home - 홈 화면](https://github.com/youngseo9603/food_trip/wiki/%ED%99%88)
 ***
 
 ### 예시
