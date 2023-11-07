@@ -7,7 +7,7 @@ API 명세서
 
 **유저**
 * [/user/login - 로그인](https://github.com/youngseo9603/food_trip/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* [/user/join - 회원가입]()
+* [/user/join - 회원가입](https://github.com/youngseo9603/food_trip/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [/user/mypage - 마이페이지 조회]()
 * [/user/mypage - 마이페이지 정보 수정]()
 * [/user/password - 비밀번호 재설정]()
