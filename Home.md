@@ -17,9 +17,15 @@ API 명세서
 
 **여행**
 * [/trip/search - 여행지 검색]()
-* [/trip/list - 여행 목록]()
-* [/trip/{tripIndex} - 여행 정보 조회]()
-* [/trip/{tripIndex} - 여행 정보 수정]()
+
+**여행 일정**
+* [/plan/list - 전체 여행 계획 목록]()
+* [/plan/{wholePlanIndex} - 여행 계획 정보 조회]()
+* [/plan/{wholePlanIndex} - 여행 계획 정보 등록]()
+* [/plan/{wholePlanIndex} - 여행 계획 정보 수정]()
+* [/plan/{wholePlanIndex} - 여행 계획 정보 삭제]()
+* [/plan/wholePlanIndex={wholePlanIndex}&&planDayIndex={planDayIndex} - 여행 계획 날짜별 조회]()
+* [/plan/wholePlanIndex={wholePlanIndex}&&planDayIndex={planDayIndex} - 여행 계획 날짜별 수정]()
 
 
 
