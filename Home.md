@@ -34,7 +34,7 @@ API 명세서
 * [/board/{boardIndex} - 게시판 상세 조회](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 * [/board/{boardIndex} - 게시판 생성](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%9D%EC%84%B1)
 * [/board/{boardIndex} - 게시판 수정](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%88%98%EC%A0%95)
-* [/board/{boardIndex} - 게시판 삭제]()
+* [/board/{boardIndex} - 게시판 삭제](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%82%AD%EC%A0%9C)
 * [/board/search - 게시판 검색]()
 
 ***
