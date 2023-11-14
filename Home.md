@@ -19,7 +19,7 @@ API 명세서
 * [/trip/search - 여행지 검색](https://github.com/youngseo9603/food_trip/wiki/%EC%97%AC%ED%96%89%EC%A7%80-%EA%B2%80%EC%83%89)
 
 **여행 일정**
-* [/plan/list - 전체 여행 계획 목록](https://github.com/youngseo9603/food_trip/wiki/%EB%82%B4-%EC%97%AC%ED%96%89-%EB%AA%A9%EB%A1%9D)
+* [/plan/list - 내 여행 계획 목록](https://github.com/youngseo9603/food_trip/wiki/%EB%82%B4-%EC%97%AC%ED%96%89-%EB%AA%A9%EB%A1%9D)
 * [/plan/{wholePlanIndex} - 여행 계획 정보 조회]()
 * [/plan/{wholePlanIndex} - 여행 계획 정보 등록]()
 * [/plan/{wholePlanIndex} - 여행 계획 정보 수정]()
