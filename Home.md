@@ -23,7 +23,7 @@ API 명세서
 * [/plan/{wholePlanIndex} - 여행 계획 정보 조회](https://github.com/youngseo9603/food_trip/wiki/%EC%97%AC%ED%96%89-%EA%B3%84%ED%9A%8D-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 * [/plan - 여행 계획 정보 등록](https://github.com/youngseo9603/food_trip/wiki/%EC%97%AC%ED%96%89-%EA%B3%84%ED%9A%8D-%EB%93%B1%EB%A1%9D)
 * [/plan/{wholePlanIndex} - 여행 계획 정보 수정](https://github.com/youngseo9603/food_trip/wiki/%EC%97%AC%ED%96%89-%EA%B3%84%ED%9A%8D-%EC%88%98%EC%A0%95)
-* [/plan/{wholePlanIndex} - 여행 계획 정보 삭제]()
+* [/plan/{wholePlanIndex} - 여행 계획 정보 삭제](https://github.com/youngseo9603/food_trip/wiki/%EC%97%AC%ED%96%89-%EA%B3%84%ED%9A%8D-%EC%82%AD%EC%A0%9C)
 * [/plan/wholePlanIndex={wholePlanIndex}&&planDayIndex={planDayIndex} - 여행 계획 날짜별 조회]()
 * [/plan/wholePlanIndex={wholePlanIndex}&&planDayIndex={planDayIndex} - 여행 계획 날짜별 수정]()
 
