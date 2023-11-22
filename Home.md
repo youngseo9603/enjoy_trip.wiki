@@ -37,4 +37,9 @@ API 명세서
 * [/board/{boardIndex} - 게시판 삭제](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%82%AD%EC%A0%9C)
 * [/board/search - 게시판 검색](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B2%80%EC%83%89)
 
+**위시리스트**
+* [/wish] (get : 리스트 반환)
+* [/wish] (post : 위시리스트에 위시 넣기, requestbody: wish entity)
+* [/wish] (delete: 위시리스테에 위시 삭제, requeustbody: wish index)
+
 ***
