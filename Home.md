@@ -53,7 +53,7 @@ API 명세서
 * [/board/search - 게시판 검색](https://github.com/youngseo9603/food_trip/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B2%80%EC%83%89)
 
 **위시리스트**
-* [/wish - 위시 리스트 조회]()
+* [/wish - 위시 리스트 조회](https://github.com/youngseo9603/food_trip/wiki/%EC%9C%84%EC%8B%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
 * [/wish - 위시 생성]()
 
